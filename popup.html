@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 220px;
+      font-family: sans-serif;
+      padding: 14px;
+      margin: 0;
+      background: #f8f9fa;
+    }
+
+    h3 {
+      margin: 0 0 12px 0;
+      font-size: 14px;
+      color: #2d3436;
+      text-align: center;
+    }
+
+    .btn {
+      width: 100%;
+      color: white;
+      border: none;
+      padding: 12px;
+      cursor: pointer;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: 0.2s;
+      font-size: 13px;
+    }
+
+    /* 初始状态：紫色 */
+    .start-state {
+      background: #6c5ce7;
+    }
+
+    .start-state:hover {
+      background: #5b4cc4;
+    }
+
+    /* 正在录音状态：红色闪烁氛围 */
+    .recording-state {
+      background: #ff7675;
+      animation: pulse 1.5s infinite;
+    }
+
+    .recording-state:hover {
+      background: #e17055;
+    }
+
+    #status {
+      font-size: 11px;
+      color: #b2bec3;
+      text-align: center;
+      margin-top: 8px;
+      line-height: 1.4;
+    }
+
+    @keyframes pulse {
+      0% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0.8;
+      }
+
+      100% {
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <h3>🎵 底层音频提取器 V4.0</h3>
+
+  <!-- 只有一个核心按钮，动态切换状态 -->
+  <button class="btn start-state" id="actionBtn">点击开始捕获</button>
+
+  <div id="status">无视防录音机制，直接录制页面声音</div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>

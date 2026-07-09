@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "底层标签页音频抓取器",
+  "version": "3.0",
+  "description": "无视网页防御，直接抓取标签页声音",
+  "permissions": [
+    "activeTab",
+    "tabCapture"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
